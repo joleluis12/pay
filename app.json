@@ -1,0 +1,18 @@
+{
+  "expo": {
+    "name": "GooglePayExpo",
+    "slug": "googlepayExpo",
+    "scheme": "googlepayexpo",
+    "plugins": [
+      [
+        "@stripe/stripe-react-native",
+        {
+          "enableGooglePay": true
+        }
+      ]
+    ],
+    "android": {
+      "package": "com.googlepay.expo"
+    }
+  }
+}
